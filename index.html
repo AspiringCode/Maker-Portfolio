@@ -20,6 +20,11 @@
     background-repeat: no-repeat;
     background-position: var(--pos, 50% 50%);
   }
+  .project.glasses {
+    background-color: #E5E4D9;
+    background-size: cover, min(114vw, 145svh) auto;
+    background-repeat: no-repeat;
+  }
   .project-text { padding: clamp(20px, 4vw, 48px); max-width: 100%; }
   h2 { margin: 0 0 0.35em; font-size: clamp(1.6rem, 4.5vw, 3.2rem); line-height: 1.1; text-shadow: 0 1px 10px rgba(0, 0, 0, 0.55); }
   a { color: #fff; font-size: clamp(1rem, 2.2vw, 1.2rem); text-decoration: underline; text-underline-offset: 0.2em; margin-right: 1.4em; display: inline-block; margin-bottom: 0.3em; }
@@ -28,7 +33,7 @@
 </head>
 <body>
 
-<section class="project" style="--img: url(assets/01-smart-glasses-prototype.jpg); --pos: 50% 22%;" aria-labelledby="p01">
+<section class="project glasses" style="--img: url(assets/01-smart-glasses-render.png); --pos: center, 50% calc(50% - 12svh);" aria-labelledby="p01">
   <div class="project-text">
     <h2 id="p01">CSRSEF Smart Glasses Prototype</h2>
     <a href="https://github.com/AspiringCode/CSRSEF-public" target="_blank" rel="noopener noreferrer">CSRSEF-public repository</a>
